@@ -1,0 +1,318 @@
+/* ---------- Genel ---------- */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #f4f4f6;
+  color: #222;
+}
+
+a {
+  color: #6d28d9;
+}
+
+main {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px 16px;
+}
+
+main.dar {
+  max-width: 560px;
+}
+
+h1 {
+  margin-top: 0;
+}
+
+/* ---------- Üst menü ---------- */
+header {
+  background: #1e1b2e;
+  color: white;
+  padding: 14px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+nav a {
+  color: #ddd;
+  text-decoration: none;
+  margin-left: 16px;
+}
+
+nav a:hover,
+nav a.aktif {
+  color: white;
+  border-bottom: 2px solid #a78bfa;
+}
+
+footer {
+  text-align: center;
+  padding: 20px;
+  color: #888;
+  font-size: 14px;
+}
+
+/* ---------- Liste sayfası ---------- */
+#arama {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  margin-bottom: 20px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 20px;
+}
+
+.kart {
+  background: white;
+  border-radius: 8px;
+  padding: 12px;
+  text-decoration: none;
+  color: #222;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+  transition: transform 0.2s;
+}
+
+.kart:hover {
+  transform: translateY(-4px);
+}
+
+.kart h3 {
+  margin: 10px 0 4px;
+  font-size: 16px;
+}
+
+.kart p {
+  margin: 0;
+  color: #666;
+  font-size: 14px;
+}
+
+/* Albüm kapağı (renkli kare) */
+.kapak {
+  aspect-ratio: 1 / 1;
+  border-radius: 6px;
+  color: white;
+  font-weight: bold;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 10px;
+}
+
+/* ---------- Detay sayfası ---------- */
+.geri {
+  display: inline-block;
+  margin-bottom: 16px;
+}
+
+.detay-ust {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+.detay-ust .kapak {
+  width: 220px;
+  font-size: 22px;
+}
+
+.detay-ust h1 {
+  margin-bottom: 4px;
+}
+
+.detay-ust p {
+  margin: 6px 0;
+}
+
+/* Müzik çalar */
+.oynatici {
+  background: #1e1b2e;
+  color: white;
+  padding: 14px 16px;
+  border-radius: 8px;
+  margin-bottom: 12px;
+}
+
+.oynatici p {
+  margin: 0 0 10px;
+}
+
+/* Video şarkı seçilene kadar gizli */
+.oynatici iframe {
+  display: none;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: none;
+  border-radius: 6px;
+}
+
+.cal {
+  background: #6d28d9;
+  color: white;
+  border: none;
+  border-radius: 50%;
+  width: 32px;
+  height: 32px;
+  cursor: pointer;
+}
+
+.cal:hover {
+  background: #5b21b6;
+}
+
+tr.caliyor {
+  background: #ede9fe;
+  font-weight: bold;
+}
+
+.sanatci {
+  font-size: 18px;
+  color: #6d28d9;
+}
+
+/* ---------- Tablo ---------- */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+th,
+td {
+  padding: 10px;
+  text-align: left;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background: #1e1b2e;
+  color: white;
+}
+
+tbody tr:hover {
+  background: #f3efff;
+}
+
+.filtre {
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.filtre select {
+  padding: 6px;
+}
+
+#ozet {
+  color: #666;
+}
+
+/* ---------- Form ---------- */
+form {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+}
+
+label {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="number"],
+select,
+textarea {
+  width: 100%;
+  padding: 8px;
+  margin-top: 4px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  font-size: 15px;
+}
+
+.filtre select {
+  width: auto;
+}
+
+.onay-satiri {
+  font-weight: normal;
+}
+
+.hatali {
+  border-color: #dc2626 !important;
+}
+
+.hata-mesaji {
+  color: #dc2626;
+  font-size: 13px;
+}
+
+.bilgi {
+  color: #6d28d9;
+  font-weight: bold;
+}
+
+.sonuc {
+  padding: 12px;
+  border-radius: 6px;
+}
+
+.sonuc.basarili {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.sonuc.hata {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+/* ---------- Buton ---------- */
+.buton {
+  display: inline-block;
+  margin-top: 16px;
+  padding: 10px 18px;
+  background: #6d28d9;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  text-decoration: none;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.buton:hover {
+  background: #5b21b6;
+}
+
+.bos {
+  color: #666;
+}

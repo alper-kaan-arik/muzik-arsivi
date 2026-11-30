@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Şarkı Listesi - Müzik Arşivi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎵 Müzik Arşivi</div>
+    <nav>
+      <a href="index.html">Albümler</a>
+      <a href="sarkilar.html" class="aktif">Şarkı Listesi</a>
+      <a href="oner.html">Albüm Öner</a>
+    </nav>
+  </header>
+
+  <main>
+    <h1>Şarkı Listesi</h1>
+    <p>Arşivdeki tüm albümlerin şarkıları tek tabloda.</p>
+
+    <div class="filtre">
+      <label for="albumSecimi">Albüm:</label>
+      <select id="albumSecimi">
+        <option value="hepsi">Tüm albümler</option>
+      </select>
+      <span id="ozet"></span>
+    </div>
+
+    <table>
+      <thead>
+        <tr>
+          <th>#</th>
+          <th>Şarkı</th>
+          <th>Albüm</th>
+          <th>Sanatçı</th>
+          <th>Yıl</th>
+          <th>Süre</th>
+        </tr>
+      </thead>
+      <!-- Satırlar JavaScript ile eklenir -->
+      <tbody id="sarkiTablosu"></tbody>
+    </table>
+  </main>
+
+  <footer>CEN227 Internet Programming · Müzik Arşivi</footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

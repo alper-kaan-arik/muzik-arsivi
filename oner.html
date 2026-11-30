@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Albüm Öner - Müzik Arşivi</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="logo">🎵 Müzik Arşivi</div>
+    <nav>
+      <a href="index.html">Albümler</a>
+      <a href="sarkilar.html">Şarkı Listesi</a>
+      <a href="oner.html" class="aktif">Albüm Öner</a>
+    </nav>
+  </header>
+
+  <main class="dar">
+    <h1>Albüm Öner</h1>
+    <p>Arşive eklenmesini istediğiniz albümü bize bildirin.</p>
+    <p id="benzerBilgi" class="bilgi"></p>
+
+    <!-- novalidate: doğrulamayı tarayıcı değil, script.js yapar -->
+    <form id="oneriFormu" novalidate>
+      <label for="adSoyad">Ad Soyad</label>
+      <input type="text" id="adSoyad">
+      <span class="hata-mesaji" id="adSoyadHata"></span>
+
+      <label for="eposta">E-posta</label>
+      <input type="email" id="eposta">
+      <span class="hata-mesaji" id="epostaHata"></span>
+
+      <label for="albumAdi">Albüm Adı</label>
+      <input type="text" id="albumAdi">
+      <span class="hata-mesaji" id="albumAdiHata"></span>
+
+      <label for="sanatci">Sanatçı</label>
+      <input type="text" id="sanatci">
+      <span class="hata-mesaji" id="sanatciHata"></span>
+
+      <label for="yil">Çıkış Yılı</label>
+      <input type="number" id="yil">
+      <span class="hata-mesaji" id="yilHata"></span>
+
+      <label for="tur">Tür</label>
+      <select id="tur">
+        <option value="">Seçiniz</option>
+        <option>Pop</option>
+        <option>Rock</option>
+        <option>Rap / Hip-Hop</option>
+        <option>Caz</option>
+        <option>Elektronik</option>
+        <option>Türk Halk Müziği</option>
+        <option>Diğer</option>
+      </select>
+      <span class="hata-mesaji" id="turHata"></span>
+
+      <label for="not">Neden öneriyorsunuz? (isteğe bağlı)</label>
+      <textarea id="not" rows="3"></textarea>
+
+      <label class="onay-satiri">
+        <input type="checkbox" id="onay"> Bilgilerimin doğru olduğunu onaylıyorum.
+      </label>
+      <span class="hata-mesaji" id="onayHata"></span>
+
+      <button type="submit" class="buton">Gönder</button>
+    </form>
+
+    <p id="sonuc"></p>
+  </main>
+
+  <footer>CEN227 Internet Programming · Müzik Arşivi</footer>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
